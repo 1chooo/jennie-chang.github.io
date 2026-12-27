@@ -2,12 +2,12 @@
 
 Portfolio site for Jennie Chang, marketing analyst and storyteller.
 
-**Live:** https://1chooo.github.io/jennie-chang.github.io/
+**Live:** https://jennie-chang.github.io/
 
 ## Stack
 
 - Vite + React + TypeScript
-- GitHub Pages via GitHub Actions (base path `/jennie-chang.github.io/`)
+- GitHub Pages via GitHub Actions
 
 ## Develop
 
@@ -16,7 +16,7 @@ npm install
 npm run dev
 ```
 
-Open http://localhost:5173/jennie-chang.github.io/
+Open http://localhost:5180/
 
 ```bash
 npm run build
